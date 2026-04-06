@@ -1,0 +1,73 @@
+name: icon_assessment
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.1
+  bloc: ^9.2.0
+  go_router: ^17.1.0
+  shared_preferences: ^2.5.5
+  get_it: ^9.2.1
+  dart_either: ^2.1.0
+  dio: ^5.4.0
+  fluttertoast: ^9.0.0
+  cached_network_image: ^3.4.1
+  carousel_slider: ^5.1.2
+  internet_connection_checker_plus: ^2.9.1+2
+  flutter_html: ^3.0.0
+  flutter_localizations:
+    sdk: flutter
+  responsive_navigation_bar: ^6.2.0
+  infinite_scroll_pagination: ^5.1.1
+  path_provider: ^2.1.5
+  open_filex: ^4.7.0
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^7.2.0
+  iconsax_flutter: ^1.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+
+
+# The following section is specific to Flutter packages.
+flutter:
+
+
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/images/
+    - assets/vectors/
+  #   - images/a_dot_ham.jpeg
+
+
+  fonts:
+    - family: Alexandria
+      fonts:
+        - asset: assets/fonts/Alexandria-VariableFont_wght.ttf
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+
