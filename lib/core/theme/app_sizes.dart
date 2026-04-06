@@ -51,7 +51,7 @@ class AppSizes {
   static const double homeHeaderLogoHeight = 50;
   static const double homeHeaderLogoWidth = 120;
   static const double homeHeaderTitleBottom = 180;
-  static const double homeHeaderStatsBottom = 5;
+  static const double homeHeaderStatsBottom = 15;
   static const double homeStatCardSize = 100;
   static const double homeStatCardRadius = 25;
   static const double homeProductCarouselHeight = 200;
